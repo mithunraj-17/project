@@ -1,0 +1,64 @@
+.feedback-card {
+  background: #fdfdfd;
+  border: 1px solid #e2e2e2;
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.feedback-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.feedback-card p {
+  margin: 8px 0;
+  font-size: 14px;
+  color: #444;
+}
+
+.feedback-card strong {
+  color: #222;
+}
+
+.user-link {
+  color: #007bff;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.user-link:hover {
+  color: #0056b3;
+}
+
+.status-select {
+  padding: 6px 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  background-color: #fff;
+  outline: none;
+  transition: border 0.2s ease;
+}
+
+.status-select:focus {
+  border-color: #4a90e2;
+  box-shadow: 0 0 5px rgba(74, 144, 226, 0.3);
+}
+
+.delete-btn {
+  background: #ff4d4d;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  font-size: 13px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background 0.2s ease;
+}
+
+.delete-btn:hover {
+  background: #d93636;
+}

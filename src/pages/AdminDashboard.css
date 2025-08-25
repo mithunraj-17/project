@@ -1,0 +1,66 @@
+.admin-dashboard {
+  max-width: 1100px;
+  margin: 30px auto;
+  padding: 25px;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.admin-dashboard h2 {
+  text-align: center;
+  font-size: 26px;
+  margin-bottom: 15px;
+  color: #333;
+  font-weight: bold;
+}
+
+.admin-dashboard p {
+  font-size: 15px;
+  margin-bottom: 20px;
+  text-align: center;
+  color: #555;
+}
+
+.admin-dashboard strong {
+  color: #222;
+}
+
+.admin-dashboard .search-box {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 25px;
+}
+
+.admin-dashboard .search-box input {
+  padding: 10px 14px;
+  width: 300px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.admin-dashboard .search-box input:focus {
+  border-color: #4a90e2;
+  box-shadow: 0 0 6px rgba(74, 144, 226, 0.3);
+}
+
+.admin-dashboard .feedback-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* 2 per row */
+  gap: 20px;
+}
+
+.admin-dashboard .feedback-list.single {
+  grid-template-columns: 1fr; /* fallback if only 1 card */
+}
+
+.admin-dashboard .no-feedback {
+  text-align: center;
+  font-size: 16px;
+  color: #888;
+  margin-top: 30px;
+}
